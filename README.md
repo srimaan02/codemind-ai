@@ -1,45 +1,69 @@
 # CodeMind AI
 
-## AI-Powered Software Engineering Assistant
+## An Intelligent Software Repository Analysis Platform Using Machine Learning and Generative AI
 
-CodeMind AI is a full-stack AI platform that helps developers improve software quality using Artificial Intelligence, Machine Learning, and Large Language Models.
+### Project Overview
 
-## Features
+CodeMind AI is a proposed intelligent software repository analysis platform that combines Static Code Analysis, Machine Learning, and Generative AI to assist software developers.
 
-- AI Code Review
-- Bug Prediction
-- GitHub Repository Analysis
-- AI Chat Assistant
-- Security Scanner
-- Test Case Generation
-- SQL Query Optimization
-- API Performance Monitoring
+The platform aims to analyse GitHub repositories, identify potential coding issues, predict defect-prone code changes, and provide repository-aware AI assistance.
 
-## Tech Stack
+### Problem Statement
 
-### Frontend
+Developers working with large software repositories face challenges in identifying bugs, security vulnerabilities, and code-quality issues. Manual code reviews can be time-consuming, while traditional analysis tools may not provide predictive insights or contextual explanations.
+
+CodeMind AI aims to address these challenges through an integrated repository analysis platform.
+
+### Key Features
+
+1. GitHub Repository Integration
+2. Static Code Analysis
+3. Machine Learning-Based Defect Prediction
+4. AI-Assisted Code Review
+5. RAG-Based Repository Assistant
+6. Code Quality Analytics Dashboard
+
+### Proposed Technology Stack
+
+#### Frontend
+- React.js
 - Next.js
-- React
 - TypeScript
 - Tailwind CSS
 
-### Backend
-- FastAPI
+#### Backend
 - Python
+- FastAPI
 
-### AI/ML
-- Hugging Face Transformers
-- CodeBERT
-- XGBoost
-- LangChain
-- Llama
-
-### Database
+#### Database
 - PostgreSQL
-- Redis
-- Qdrant
 
-### DevOps
+#### Machine Learning
+- Scikit-learn
+- Logistic Regression
+- Random Forest
+
+#### Code Analysis and Generative AI
+- Static Analysis Tools
+- Large Language Models (LLMs)
+- Embeddings
+- Retrieval-Augmented Generation (RAG)
+- Qdrant (proposed vector database)
+
+#### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
 - Docker
-- GitHub Actions
-- AWS
+
+### Project Status
+
+Currently in the planning and documentation phase.
+
+### Developer
+
+Srimaan malar maran S
+
+### Institution
+
+VIT, Vellore
